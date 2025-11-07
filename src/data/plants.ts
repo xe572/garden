@@ -1,0 +1,22 @@
+export const plants = [
+  { id: 'tomato',     name: '番茄',     tagline: '厨房刚需，酸甜自己种',        difficulty: 2, light: '全日照 6h+',     water: '表土干就浇，忌积水',      temp: '18-28 ℃', tips: '苗高 30 cm 打顶促分枝',      icon: '🍅' },
+  { id: 'cucumber',   name: '黄瓜',     tagline: '脆嫩清爽，搭架就行',          difficulty: 2, light: '全日照',         water: '喜湿，忌干',              temp: '18-30 ℃', tips: '需支架，及时采果',          icon: '🥒' },
+  { id: 'lettuce',    name: '生菜',     tagline: '速生沙拉，30 天收',           difficulty: 1, light: '半日照',         water: '保持湿润',                temp: '15-22 ℃', tips: '间苗吃小苗',                icon: '🥬' },
+  { id: 'pepper',     name: '辣椒',     tagline: '越晒越辣',                    difficulty: 2, light: '全日照',         water: '见干见湿',                temp: '20-30 ℃', tips: '花期别缺水',                icon: '🌶️' },
+  { id: 'eggplant',   name: '茄子',     tagline: '紫皮高产',                    difficulty: 3, light: '全日照',         water: '均匀浇水',                temp: '20-30 ℃', tips: '需整枝打叶',                icon: '🍆' },
+  { id: 'basil',      name: '罗勒',     tagline: '意面灵魂，摘叶就长',          difficulty: 1, light: '半日照 4h+',     water: '见干见湿',                temp: '15-25 ℃', tips: '常掐顶，防开花',            icon: '🌿' },
+  { id: 'mint',       name: '薄荷',     tagline: '泡水神器，越剪越旺',          difficulty: 1, light: '散射光即可',     water: '保持湿润',                temp: '10-30 ℃', tips: '单独盆栽，根会霸盆',        icon: '🌱' },
+  { id: 'chives',     name: '韭菜',     tagline: '割一茬长一茬',                difficulty: 1, light: '半日照',         water: '保持湿润',                temp: '10-25 ℃', tips: '每月施一次氮肥',            icon: '🌱' },
+  { id: 'strawberry', name: '草莓',     tagline: '阳台也能结果',                difficulty: 2, light: '全日照',         water: '不干不浇',                temp: '15-25 ℃', tips: '四季品种可全年收',          icon: '🍓' },
+  { id: 'sunflower',  name: '向日葵',   tagline: '跟着太阳转',                  difficulty: 1, light: '全日照',         water: '耐旱',                    temp: '18-30 ℃', tips: '花盘重需防倒',              icon: '🌻' },
+  { id: 'daisy',      name: '雏菊',     tagline: '爆花小能手',                  difficulty: 1, light: '半日照',         water: '见干见湿',                temp: '10-25 ℃', tips: '打顶促分枝',                icon: '🌼' },
+  { id: 'pothos',     name: '绿萝',     tagline: '新手不死草',                  difficulty: 0, light: '散射光',         water: '干透浇透',                temp: '12-30 ℃', tips: '水培土培皆可',              icon: '🌿' },
+  { id: 'snake',      name: '虎尾兰',   tagline: '造氧机，耐阴王',              difficulty: 0, light: '低光即可',       water: '月浇一次',                temp: '10-35 ℃', tips: '别积水，否则烂根',          icon: '🐍' },
+  { id: 'cactus',     name: '仙人掌',   tagline: '懒人福音',                    difficulty: 0, light: '全日照',         water: '月浇一次',                temp: '5-35 ℃',  tips: '冬季断水',                  icon: '🌵' },
+  { id: 'succulent',  name: '虹之玉',   tagline: '晒晒就变红',                  difficulty: 1, light: '全日照',         water: '干透浇透',                temp: '10-30 ℃', tips: '多晒太阳出状态',            icon: '🪴' },
+  { id: 'rosemary',   name: '迷迭香',   tagline: '牛排绝配',                    difficulty: 2, light: '全日照',         water: '干透再浇',                temp: '15-26 ℃', tips: '通风差易黑杆',              icon: '🌾' },
+  { id: 'gardenia',   name: '栀子花',   tagline: '白花香满屋',                  difficulty: 3, light: '半日照',         water: '喜酸，忌碱',              temp: '16-24 ℃', tips: '定期喷硫酸亚铁',            icon: '🌺' },
+  { id: 'spider',     name: '吊兰',     tagline: '吸甲醛小能手',                difficulty: 0, light: '散射光',         water: '见干见湿',                temp: '12-28 ℃', tips: '长小吊穗可剪下繁殖',        icon: '🕸️' },
+  { id: 'petunia',    name: '矮牵牛',   tagline: '阳台爆花机器',                difficulty: 1, light: '全日照',         water: '不干不浇',                temp: '10-30 ℃', tips: '打顶三次成球',              icon: '🌸' },
+  { id: 'kalanchoe',  name: '长寿花',   tagline: '年宵花开半年',                difficulty: 1, light: '短日照',         water: '干透浇透',                temp: '15-25 ℃', tips: '花后剪枝复花',              icon: '🌺' }
+] as const;
